@@ -23,10 +23,10 @@ ELECTRON_OZONE_PLATFORM_HINT = "wayland"
 ## Selecting a renderer:
 Renderer can be selected via `renderer = "value"` where the value must be in quotes and can be set to `auto`, `gles2`, `pixman` or `vulkan`
 
-- auto picks gles2 - the default
-- gles2 is the default renderer that the compositor uses
-- vulkan can be problematic, but might fix some Nvidia issues like flickering - needs testing
-- pixman is not recommended as it relies on software rendering
+- `auto` picks `gles2` - the default
+- `gles2` is the default renderer that the compositor uses - OpenGL ES
+- `vulkan` can be problematic, but might fix some Nvidia issues like flickering - needs testing
+- `pixman` is not recommended as it is software rendering - can be useful for debugging and sanity checks, but is very slow
 
 Example:
 ```toml
