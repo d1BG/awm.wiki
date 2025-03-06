@@ -60,6 +60,8 @@ exec = [
 ## Setting Environment Variables
 Settings environment variables can be done in two ways, both of them can be multi lined for easier readability:
 
+The `ENV_VAR_NAME_1` showcases how to set a string value and `ENV_VAR_NAME_2` showcases how to set an integer.
+
 ### 1st Way
 This is the recommended AWM way.
 
@@ -79,7 +81,5 @@ env = [
     {ENV_VAR_NAME_2 = 0 }
 ]
 ```
-
-The `ENV_VAR_NAME_1` showcases how to set a string value and `ENV_VAR_NAME_2` showcases how to set an integer.
 
 
